@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Notepad</string>
+    <string name="notepad_us">Блокнот</string>
+    <string name="planer_us">Планер</string>
+    <string name="traker">Треккер</string>
+    <string name="notation">Введи текст</string>
+    <string name="notation2">PIZDA</string>
+</resources>
